@@ -14,6 +14,10 @@ the ambient light sensor of the primary display.
 
 [Download Ambient XDR 1.15](https://github.com/Simos805/ambient-xdr/releases/tag/v1.15)
 
+## Screenshot
+
+<img src="ambient-xdr-screenshot.png" alt="Ambient XDR settings in English" width="420">
+
 ## Features
 
 - Adjusts Direct XDR brightness as ambient light changes, with fractional smooth
